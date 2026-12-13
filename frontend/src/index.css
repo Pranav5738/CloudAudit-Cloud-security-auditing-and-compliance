@@ -1,0 +1,143 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cloudaudit-bg: #0a0e1a;
+  --color-cloudaudit-surface: #0f172a;
+  --color-cloudaudit-border: #1e293b;
+  --color-cloudaudit-border-light: #334155;
+  --color-cloudaudit-text: #f8fafc;
+  --color-cloudaudit-muted: #94a3b8;
+  --color-cloudaudit-muted-dark: #64748b;
+  --color-cloudaudit-primary: #3b82f6;
+  --color-cloudaudit-primary-light: #60a5fa;
+  --color-cloudaudit-success: #22c55e;
+  --color-cloudaudit-warning: #eab308;
+  --color-cloudaudit-danger: #ef4444;
+  --color-cloudaudit-orange: #f97316;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-cloudaudit-bg);
+    color: var(--color-cloudaudit-text);
+  }
+  
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: var(--color-cloudaudit-surface);
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-cloudaudit-border-light);
+    border-radius: 4px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: #475569;
+  }
+}
+
+@layer components {
+  .cloudaudit-card {
+    background-color: var(--color-cloudaudit-surface);
+    border: 1px solid var(--color-cloudaudit-border);
+    border-radius: 12px;
+    padding: 20px;
+  }
+  
+  .cloudaudit-btn {
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.875rem;
+    transition: all 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .cloudaudit-btn-primary {
+    background-color: var(--color-cloudaudit-primary);
+    color: white;
+  }
+  
+  .cloudaudit-btn-primary:hover {
+    background-color: #2563eb;
+  }
+  
+  .cloudaudit-btn-danger {
+    border: 1px solid var(--color-cloudaudit-danger);
+    color: var(--color-cloudaudit-danger);
+  }
+  
+  .cloudaudit-btn-danger:hover {
+    background-color: var(--color-cloudaudit-danger);
+    color: white;
+  }
+  
+  .cloudaudit-btn-ghost {
+    color: var(--color-cloudaudit-muted);
+  }
+  
+  .cloudaudit-btn-ghost:hover {
+    color: var(--color-cloudaudit-text);
+  }
+  
+  .cloudaudit-input {
+    width: 100%;
+    padding: 10px 16px;
+    background-color: var(--color-cloudaudit-bg);
+    border: 1px solid var(--color-cloudaudit-border-light);
+    border-radius: 8px;
+    color: var(--color-cloudaudit-text);
+    font-size: 0.875rem;
+  }
+  
+  .cloudaudit-input::placeholder {
+    color: var(--color-cloudaudit-muted-dark);
+  }
+  
+  .cloudaudit-input:focus {
+    outline: none;
+    border-color: var(--color-cloudaudit-primary);
+    ring: 1px solid var(--color-cloudaudit-primary);
+  }
+  
+  .cloudaudit-label {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--color-cloudaudit-muted-dark);
+    margin-bottom: 6px;
+    font-weight: 500;
+  }
+  
+  .cloudaudit-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+  }
+  
+  .cloudaudit-table th {
+    text-align: left;
+    padding: 10px 12px;
+    color: var(--color-cloudaudit-muted);
+    font-weight: 600;
+    border-bottom: 1px solid var(--color-cloudaudit-border-light);
+  }
+  
+  .cloudaudit-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--color-cloudaudit-border);
+  }
+}
