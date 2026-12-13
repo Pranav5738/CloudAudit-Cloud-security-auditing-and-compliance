@@ -31,7 +31,7 @@ def run():
 
     # 1. Create demo user
     user = User(
-        email="demo@vigil.local",
+        email="demo@cloudaudit.local",
         hashed_password=get_password_hash("demo123"),
         first_name="Demo",
         last_name="User",
@@ -160,7 +160,7 @@ def run():
     db.commit()
     db.close()
     print("✅ Demo data seeded successfully!")
-    print(f"   User: demo@vigil.local / demo123")
+    print(f"   User: demo@cloudaudit.local / demo123")
     print(f"   Organization: Acme Corp (Fintech)")
     print(f"   Scans: {len(scans)}")
     print(f"   Findings: {len(findings_data)} (3 remediated)")
